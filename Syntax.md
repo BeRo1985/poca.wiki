@@ -724,3 +724,16 @@ vd.dump();
 readLine();
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+String interpolation
+====================
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var a = 123;
+var b = 42;
+var c = "bla \{a + b} blup"; // the more preferable POCA-style way
+var d = `bla ${a + b} blup`; // and as in ECMAScript 2015
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
