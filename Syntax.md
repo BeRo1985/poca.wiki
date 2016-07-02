@@ -2,7 +2,15 @@
 General
 =======
 
-In POCA is everything a expression, there are no statements. i.e. something like `var a = block { var b = 1; for(reg c = 0; c < 16; c++){ b += c + c}; b; };` and `var a = if(b < 1){1}else if(b < 4){2}else{3};` are valid POCA codes.
+In POCA is everything a expression, there are no statements. i.e. something like 
+
+    var a = block { var b = 1; for(reg c = 0; c < 16; c++){ b += c + c}; b; };
+
+and
+
+    var a = if(b < 1){1}else if(b < 4){2}else{3};
+
+are valid POCA source codes.
 
 Definitions
 ===========
